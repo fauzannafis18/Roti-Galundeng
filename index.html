@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roti Galundeng</title>
+  <meta name="description" content="Roti jadul khas penuh nostalgia, segar setiap hari sejak 2003. Pesan lewat GoFood atau WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="galundeng.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#beranda" class="logo">Roti Galundeng</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu">
+        <a href="#produk">Kenalan</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#pesan" class="btn btn-small">Pesan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+      <img class="hero-bg" src="WhatsApp%20Image%202026-11-01%20at%2018.20.52.jpeg" alt="" onerror="this.remove()">
+      <div class="container">
+        <div class="hero-text">
+          <span class="badge">Sejak 2003 · Segar setiap hari</span>
+          <h1>Roti Galundeng.</h1>
+          <p class="lead">Roti jadul khas penuh nostalgia dengan resep autentik pilihan. Dibuat segar setiap hari untuk menemani waktu santai Anda bersama keluarga.</p>
+          <div class="hero-actions">
+            <a href="#pesan" class="btn">Pesan sekarang</a>
+            <a href="#produk" class="btn btn-ghost">Kenali produknya</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUK (perkenalan) -->
+    <section class="section" id="produk">
+      <div class="container intro">
+        <h2>Kenalan dengan Roti Galundeng</h2>
+        <div>
+          <p>Roti Galundeng adalah roti jadul yang rasanya bikin kangen: lembut, wangi, dan manisnya pas. Dibuat dengan resep autentik yang kami jaga sejak dulu, cocok untuk sarapan, bekal, atau teman minum teh dan kopi sore hari.</p>
+          <p>Setiap hari roti dipanggang baru dari dapur kami, lalu langsung dikirim ke pasar, toko, dan pelanggan, jadi Anda selalu menerima roti yang masih segar.</p>
+          <ul class="chips">
+            <li>Lembut</li>
+            <li>Resep autentik</li>
+            <li>Dipanggang setiap hari</li>
+            <li>Harga terjangkau</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEUNGGULAN -->
+    <section class="section section-green" id="keunggulan">
+      <div class="container">
+        <h2>Kenapa pelanggan kembali lagi</h2>
+        <div class="grid grid-3">
+          <div class="point">
+            <h3>Segar setiap hari</h3>
+            <p>Dibuat dan didistribusikan setiap pagi, jadi rasanya selalu baru.</p>
+          </div>
+          <div class="point">
+            <h3>Resep istimewa</h3>
+            <p>Perpaduan proses handmade dan mesin modern menjaga kelembutan dan cita rasa.</p>
+          </div>
+          <div class="point">
+            <h3>Mudah dipesan</h3>
+            <p>Tersedia di pasar tradisional, toko kami, dan bisa dipesan lewat GoFood atau WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="section" id="tentang">
+      <div class="container about">
+        <h2>Tentang kami</h2>
+        <div>
+          <p>Berdiri sejak tahun <b>2003</b>, kami menghadirkan roti segar setiap hari dengan resep istimewa. Menggabungkan ketelitian <b>proses handmade</b> dan keandalan <b>mesin modern</b>, kami selalu menjaga kelembutan dan cita rasa roti terbaik untuk Anda.</p>
+          <p>Dari dapur kami, roti didistribusikan langsung setiap pagi ke pasar tradisional, toko fisik kami, hingga dapat dipesan praktis melalui <b>GoFood</b>.</p>
+          <p>Komitmen kami sederhana: <b>Menyajikan roti berkualitas, segar, dan terjangkau untuk setiap keluarga</b>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PESAN LEWAT -->
+    <section class="section" id="pesan" style="background: var(--hijau-muda);">
+      <div class="container">
+        <h2>Pesan Roti Galundeng</h2>
+        <p class="section-sub">Pilih cara yang paling nyaman buat Anda.</p>
+        <div class="order-grid">
+          <!-- GANTI href GoFood dengan link toko Anda -->
+          <a class="order-card order-gofood" href="https://gofood.link/a/SETb1DA" target="_blank" rel="noopener">
+            <h3>GoFood</h3>
+            <p>Pesan antar lewat aplikasi Gojek.</p>
+            <span class="go">Buka GoFood →</span>
+          </a>
+          <a class="order-card order-wa" href="https://api.whatsapp.com/send?phone=6282322446411&text=Halo%20Roti%20Galundeng%2C%20saya%20mau%20pesan%20roti." target="_blank" rel="noopener">
+            <h3>WhatsApp</h3>
+            <p>Chat langsung untuk pesanan dalam jumlah besar.</p>
+            <span class="go">Chat sekarang →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="section section-yellow" id="kontak">
+      <div class="container contact">
+        <h2>Ada pertanyaan?</h2>
+        <p class="contact-sub">Kirim pesan atau telepon langsung. Kami balas pada jam kerja.</p>
+        <p class="phone"><a href="tel:+6282322446411">0823-2244-6411</a></p>
+        <a href="https://api.whatsapp.com/send?phone=6282322446411&text=Halo%20Roti%20Galundeng%2C%20saya%20mau%20pesan%20roti." class="btn" target="_blank" rel="noopener">Chat WhatsApp</a>
+        <p class="contact-info">Jam kerja: setiap hari, 13.00–21.00<br>Alamat: Jln. Werkudoro (GG Gatotkaca), RT 02 / RW 07, Selatan Kereta Api No. 48, Tegalyoso, Banyuraden, Kec. Gamping, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55293</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p><strong>Roti Galundeng</strong><br>Banyuraden, Gamping, Sleman, Yogyakarta</p>
+      <p>WhatsApp: 0823-2244-6411<br>GoFood</p>
+      <p>&copy; <span id="year"></span> Roti Galundeng</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://api.whatsapp.com/send?phone=6282322446411&text=Halo%20Roti%20Galundeng%2C%20saya%20mau%20pesan%20roti." target="_blank" rel="noopener" aria-label="Chat WhatsApp">Chat WhatsApp</a>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const menu = document.getElementById("menu");
+    menuBtn.addEventListener("click", () => {
+      const open = menu.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", open);
+    });
+    menu.querySelectorAll("a").forEach(a =>
+      a.addEventListener("click", () => {
+        menu.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+      })
+    );
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
