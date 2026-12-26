@@ -20,18 +20,20 @@
         <a href="#produk">Kenalan</a>
         <a href="#keunggulan">Keunggulan</a>
         <a href="#tentang">Tentang</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="#tanya">Tanya jawab</a>
         <a href="#pesan" class="btn btn-small">Pesan</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero" id="beranda">
-      <img class="hero-bg" src="WhatsApp%20Image%202026-11-01%20at%2018.20.52.jpeg" alt="" onerror="this.remove()">
+      <img class="hero-bg" src="WhatsApp Image 2026-11-01 at 18.20.52.jpeg" alt="" onerror="this.remove()">
       <div class="container">
         <div class="hero-text">
           <span class="badge">Sejak 2003 · Segar setiap hari</span>
+          <p class="status" id="status" hidden></p>
           <h1>Roti Galundeng.</h1>
           <p class="lead">Roti jadul khas penuh nostalgia dengan resep autentik pilihan. Dibuat segar setiap hari untuk menemani waktu santai Anda bersama keluarga.</p>
           <div class="hero-actions">
@@ -42,7 +44,6 @@
       </div>
     </section>
 
-    <!-- PRODUK (perkenalan) -->
     <section class="section" id="produk">
       <div class="container intro">
         <h2>Kenalan dengan Roti Galundeng</h2>
@@ -58,8 +59,6 @@
         </div>
       </div>
     </section>
-
-    <!-- KEUNGGULAN -->
     <section class="section section-green" id="keunggulan">
       <div class="container">
         <h2>Kenapa pelanggan kembali lagi</h2>
@@ -79,8 +78,6 @@
         </div>
       </div>
     </section>
-
-    <!-- TENTANG -->
     <section class="section" id="tentang">
       <div class="container about">
         <h2>Tentang kami</h2>
@@ -92,13 +89,11 @@
       </div>
     </section>
 
-    <!-- PESAN LEWAT -->
     <section class="section" id="pesan" style="background: var(--hijau-muda);">
       <div class="container">
         <h2>Pesan Roti Galundeng</h2>
         <p class="section-sub">Pilih cara yang paling nyaman buat Anda.</p>
         <div class="order-grid">
-          <!-- GANTI href GoFood dengan link toko Anda -->
           <a class="order-card order-gofood" href="https://gofood.link/a/SETb1DA" target="_blank" rel="noopener">
             <h3>GoFood</h3>
             <p>Pesan antar lewat aplikasi Gojek.</p>
@@ -112,22 +107,64 @@
         </div>
       </div>
     </section>
+    <section class="section" id="form">
+      <div class="container split">
+        <div>
+          <h2>Susun pesananmu</h2>
+          <p class="section-sub">Isi formulirnya, lalu pesan otomatis tertulis di WhatsApp. Tinggal tekan kirim.</p>
+          <ol class="steps">
+            <li>Isi nama, jumlah, dan tanggal.</li>
+            <li>Kirim pesan yang muncul di WhatsApp.</li>
+            <li>Tunggu konfirmasi ketersediaan dari kami.</li>
+          </ol>
+        </div>
+        <form class="form" id="orderForm">
+          <label>Nama <input name="nama" required autocomplete="name"></label>
+          <label>Jumlah paket (Rp5.000 isi 4 roti) <input name="jumlah" type="number" min="1" value="1" required></label>
+          <label>Untuk tanggal <input name="tanggal" type="date" required></label>
+          <label>Cara terima
+            <select name="cara"><option>Ambil di toko</option><option>Diantar (tanya dulu)</option></select>
+          </label>
+          <label>Catatan <textarea name="catatan" rows="3"></textarea></label>
+          <button class="btn" type="submit">Kirim lewat WhatsApp</button>
+        </form>
+      </div>
+    </section>
+    <section class="section section-loc" id="lokasi">
+      <div class="container split">
+        <div>
+          <h2>Mampir ke toko</h2>
+          <p>Jl. Werkudoro (Gg. Gatotkaca) No. 48, Tegalyoso, Banyuraden, Gamping, Sleman. Di selatan rel kereta api.</p>
+          <p><strong>Buka setiap hari, 13.00–20.30 WIB</strong></p>
+          <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/JVmJmQDhsAt7h29b7?g_st=aw">Buka di Google Maps</a>
+        </div>
+        <iframe class="map" title="Peta lokasi Roti Galundeng" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?cid=6646684697141017834&output=embed"></iframe>
+      </div>
+    </section>
 
-    <!-- KONTAK -->
+    <section class="section" id="tanya">
+      <div class="container faq">
+        <h2>Tanya jawab</h2>
+        <details><summary>Bisa pesan buat acara atau arisan?</summary><p>Bisa. Isi formulir pesanan dengan jumlah paket dan tanggalnya, lalu kami konfirmasi lewat WhatsApp.</p></details>
+        <details><summary>Sebaiknya pesan kapan?</summary><p>Makin awal makin baik, terutama untuk jumlah banyak. Chat kami untuk memastikan tanggalnya bisa.</p></details>
+        <details><summary>Bisa beli satuan?</summary><p>Roti kami jual per paket: Rp5.000 dapat 4 roti.</p></details>
+        <details><summary>Bisa diantar?</summary><p>Bisa pesan antar lewat GoFood. Untuk pengantaran pesanan besar, tanyakan dulu lewat WhatsApp.</p></details>
+      </div>
+    </section>
+
     <section class="section section-yellow" id="kontak">
       <div class="container contact">
         <h2>Ada pertanyaan?</h2>
         <p class="contact-sub">Kirim pesan atau telepon langsung. Kami balas pada jam kerja.</p>
         <p class="phone"><a href="tel:+6282322446411">0823-2244-6411</a></p>
         <a href="https://api.whatsapp.com/send?phone=6282322446411&text=Halo%20Roti%20Galundeng%2C%20saya%20mau%20pesan%20roti." class="btn" target="_blank" rel="noopener">Chat WhatsApp</a>
-        <p class="contact-info">Jam kerja: setiap hari, 13.00–21.00<br>Alamat: Jln. Werkudoro (GG Gatotkaca), RT 02 / RW 07, Selatan Kereta Api No. 48, Tegalyoso, Banyuraden, Kec. Gamping, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55293</p>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-grid">
-      <p><strong>Roti Galundeng</strong><br>Banyuraden, Gamping, Sleman, Yogyakarta</p>
+      <p><strong>Roti Galundeng</strong><br>Roti jadul sejak 2003</p>
       <p>WhatsApp: 0823-2244-6411<br>GoFood</p>
       <p>&copy; <span id="year"></span> Roti Galundeng</p>
     </div>
@@ -150,6 +187,23 @@
     );
 
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    const jam = Number(new Intl.DateTimeFormat("en-GB", { hour: "2-digit", hourCycle: "h23", timeZone: "Asia/Jakarta" }).format(new Date()));
+    const status = document.getElementById("status");
+    const buka = jam >= 13 && jam < 20.3;
+    status.textContent = buka ? "Sedang buka, sampai 20.30 WIB" : "Sedang tutup, buka pukul 13.00 WIB";
+    status.classList.toggle("tutup", !buka);
+    status.hidden = false;
+
+    const form = document.getElementById("orderForm");
+    form.tanggal.min = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta" }).format(new Date());
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(form));
+      const tgl = d.tanggal.split("-").reverse().join("-");
+      const teks = `Halo Roti Galundeng, saya mau pesan.\nNama: ${d.nama}\nJumlah: ${d.jumlah} paket (${d.jumlah * 4} roti)\nPerkiraan harga: Rp${(d.jumlah * 5000).toLocaleString("id-ID")}\nTanggal: ${tgl}\nCara terima: ${d.cara}\nCatatan: ${d.catatan || "-"}`;
+      window.open("https://api.whatsapp.com/send?phone=6282322446411&text=" + encodeURIComponent(teks), "_blank", "noopener");
+    });
   </script>
 </body>
 </html>

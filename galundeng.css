@@ -257,3 +257,26 @@ a { color: inherit; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+/* ===== Tambahan: status, formulir, peta, tanya jawab ===== */
+.status { width: fit-content; font-weight: 600; color: #126b2c; }
+.status::before { content: "●"; margin-right: .5em; }
+.status.tutup { color: #a33208; }
+.split { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: start; }
+.split > * { min-width: 0; }
+.steps { padding-left: 1.2rem; }
+.steps li { margin-bottom: .6rem; }
+.form { display: grid; gap: 1rem; }
+.form label { display: grid; gap: .3rem; font-weight: 600; }
+.form input, .form select, .form textarea {
+  width: 100%; font: inherit; color: var(--teks); background: #fff;
+  border: 2px solid var(--hijau-muda); border-radius: 10px; padding: .65em .8em;
+}
+.section-loc { background: var(--kuning-muda); }
+.map { width: 100%; height: 380px; border: 0; border-radius: 20px; }
+.faq { max-width: 760px; }
+.faq details { border-bottom: 1px solid #e7c999; padding: 1rem 0; }
+.faq summary { cursor: pointer; font-weight: 600; font-size: 1.1rem; }
+.faq details p { margin: .6rem 0 0; color: var(--teks-pudar); }
+
+@media (max-width: 960px) { .menu { gap: 1rem; } }
+@media (max-width: 800px) { .split { grid-template-columns: 1fr; gap: 1.5rem; } }
